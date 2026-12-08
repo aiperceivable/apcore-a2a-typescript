@@ -1,3 +1,17 @@
+> [!WARNING]
+> **This repository is no longer maintained.**
+>
+> The TypeScript SDK for `apcore-a2a` has been migrated and consolidated into **[apstack/apcore-kit](https://github.com/apstack/apcore-kit)** (under [`typescript/src/a2a`](https://github.com/apstack/apcore-kit/tree/main/typescript/src/a2a)).
+>
+> This repository is kept for historical reference only and will not receive further updates, bug fixes, security patches, or releases. Please open all issues, discussions, and pull requests in the new repository.
+>
+> - **New repository:** [apstack/apcore-kit](https://github.com/apstack/apcore-kit)
+> - **Replacement package:** `npm install apcore-kit` (import from `apcore-kit/a2a`)
+> - **Documentation:** [kit.apstack.org/a2a/](https://kit.apstack.org/a2a/)
+> - **Migration guide:** [Upgrade to the unified SDK](https://kit.apstack.org/migration/unified-sdk/)
+
+---
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/aiperceivable/apcore-a2a/main/apcore-a2a-logo.svg" alt="apcore-a2a logo" width="200"/>
 </div>
